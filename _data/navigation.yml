@@ -1,5 +1,7 @@
 # main links
 main:
+  - title: "바리 개발일지"
+    url: /bari-devlog/
   - title: "Quick-Start Guide"
     url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
   # - title: "About"
